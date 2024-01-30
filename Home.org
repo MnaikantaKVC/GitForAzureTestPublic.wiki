@@ -1,3 +1,5 @@
+How to create a VM in Azure?
+
 Creating a Virtual Machine (VM) in Microsoft Azure involves several steps. Below is a simplified guide to help you create a VM in the Azure portal:
 1.	Sign in to the Azure Portal:
 •	Go to [Azure Portal](https://portal.azure.com/).
@@ -33,3 +35,28 @@ Creating a Virtual Machine (VM) in Microsoft Azure involves several steps. Below
 •	In the VM's overview page, click on "Connect" to get connection details.
 •	Use these details to connect to your VM via Remote Desktop Protocol (RDP) for Windows or SSH for Linux.
 That's it! You have now created a Virtual Machine in Azure. Remember to manage your VM, including stopping or deallocating it when not in use to avoid unnecessary costs. Additionally, make sure to configure networking, security, and other settings as needed for your specific use case.
+
+How to open ports on Azure VM?
+
+To open ports on an Azure Virtual Machine (VM), you typically need to configure Network Security Group (NSG) rules to allow inbound and outbound traffic on specific ports. Here's a step-by-step guide on how to open ports on an Azure VM:
+Using the Azure Portal:
+1.	Navigate to the Azure Portal:
+•	Go to Azure Portal and sign in.
+2.	Locate your VM:
+•	In the left-hand menu, go to "Virtual machines" and select the VM for which you want to open ports.
+3.	Open Networking Settings:
+•	In the VM's menu, select "Networking" under "Settings."
+4.	Configure Inbound Port Rules:
+•	In the "Inbound port rules" section, you can add a new rule to open a specific port:
+•	Click on "Add inbound port rule."
+•	Provide a name for the rule.
+•	Set the Priority (lower numbers have higher priority).
+•	Specify the Source (e.g., Any, IP address range).
+•	Set the Source port ranges (if applicable).
+•	Choose the Destination (e.g., Any, IP address range).
+•	Set the Destination port ranges to the port you want to open.
+•	Select the Protocol (TCP, UDP, or Any).
+5.	Save Changes:
+•	After configuring the rule, click "Add" or "Save" to apply the changes.
+6.	Review and Confirm:
+•	Review the changes and confirm the creation of the rule.
