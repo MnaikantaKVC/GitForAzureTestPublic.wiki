@@ -63,7 +63,9 @@ Install Samba:
 
      * sudo systemctl restart smbd.service nmbd.service
 
-10.      Map the Ubuntu server networking Drive in PC
-* Minimize screen and open ThisPC and Map a network Drive
+10.      How to access the share from local
+ Map the Ubuntu server networking Drive in PC
+     * Minimize screen and open ThisPC and Map a network Drive
 
-* \\IPaddress\[share]
+     * \\IPaddress\[share]
+        * Give credentials of Ubuntu server and can access the shared folder from Ubuntu. 
