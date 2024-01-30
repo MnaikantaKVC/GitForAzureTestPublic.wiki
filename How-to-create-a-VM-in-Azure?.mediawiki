@@ -1,0 +1,37 @@
+
+
+Creating a Virtual Machine (VM) in Microsoft Azure involves several steps. Below is a simplified guide to help you create a VM in the Azure portal:
+1.Sign in to the Azure Portal: <br>
+  •Go to [Azure Portal](https://portal.azure.com/).
+  •Sign in with your Azure account.
+2.Navigate to Virtual Machines:
+  •In the Azure portal, click on "Virtual machines" in the left-hand menu.
+3.Click on "Add" to Create a New VM:
+  •Click on the "+ Add" button to start the process of creating a new VM.
+4.Basic Settings:
+  •In the "Basics" tab of the VM creation wizard:
+  •Choose a subscription.
+  •Create a new resource group or select an existing one.
+  •Enter a unique VM name.
+  •Choose a region.
+  •Select an operating system image (e.g., Windows Server, Ubuntu).
+  •Choose a username and password (for Windows) or SSH key (for Linux).
+5.Size:
+   •Choose the VM size based on your requirements, considering factors like CPU, memory, and storage capacity.
+6.Settings:
+  •Configure additional settings, such as configuring the network, enabling monitoring, and configuring extensions.
+7.Review + Create:
+  •Review your configuration settings.
+  •Click "Review + create" to move to the validation stage.
+8.Validation: 
+  •Azure will validate your configuration. Ensure there are no errors or warnings.
+9.Create:
+  •Once the validation is successful, click on the "Create" button to start the VM creation process.
+10.Deployment:
+  •Azure will deploy the VM based on your configuration. This may take a few minutes.
+11.Go to Virtual Machine:
+  •Once the deployment is complete, go to the newly created VM by clicking on its name.
+12.Connect to the VM:
+  •In the VM's overview page, click on "Connect" to get connection details.
+  •Use these details to connect to your VM via Remote Desktop Protocol (RDP) for Windows or SSH for Linux.
+   That's it! You have now created a Virtual Machine in Azure. Remember to manage your VM, including stopping or deallocating it when not in use to avoid unnecessary costs. Additionally, make sure to configure networking, security, and other settings as needed for your specific use case.
