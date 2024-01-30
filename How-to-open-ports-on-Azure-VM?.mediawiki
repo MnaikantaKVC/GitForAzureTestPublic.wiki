@@ -1,0 +1,24 @@
+
+
+To open ports on an Azure Virtual Machine (VM), you typically need to configure Network Security Group (NSG) rules to allow inbound and outbound traffic on specific ports. Here's a step-by-step guide on how to open ports on an Azure VM:
+Using the Azure Portal:
+1.Navigate to the Azure Portal:
+ •Go to Azure Portal and sign in.
+2.Locate your VM:
+  •In the left-hand menu, go to "Virtual machines" and select the VM for which you want to open ports.
+3.Open Networking Settings:
+  •In the VM's menu, select "Networking" under "Settings."
+4.Configure Inbound Port Rules:
+  •In the "Inbound port rules" section, you can add a new rule to open a specific port:
+  •Click on "Add inbound port rule."
+  •Provide a name for the rule.
+  •Set the Priority (lower numbers have higher priority).
+  •Specify the Source (e.g., Any, IP address range).
+  •Set the Source port ranges (if applicable).
+  •Choose the Destination (e.g., Any, IP address range).
+  •Set the Destination port ranges to the port you want to open.
+  •Select the Protocol (TCP, UDP, or Any).
+5.Save Changes:
+  •After configuring the rule, click "Add" or "Save" to apply the changes.
+6.Review and Confirm:
+  •Review the changes and confirm the creation of the rule.
